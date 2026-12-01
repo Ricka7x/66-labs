@@ -170,15 +170,6 @@ export const apps: App[] = [
       purchase:
         "https://www.kelviq.com/buy/aea51331-90c3-4e6c-bd67-354f97f0d45c/?enabled=snapback-pro-upgrade&plan_identifier=snapback-pro-upgrade&charge_period=ONE_TIME",
     },
-    // Black Friday 2026, ends Mon Nov 30 at 11:59 pm Central.
-    offer: {
-      name: "Black Friday",
-      code: "BF2026",
-      percentOff: 40,
-      salePrice: "$5.99",
-      endsAt: "2026-12-01T05:59:59Z",
-      endsOn: "Nov 30",
-    },
   },
   {
     slug: "peggo",
