@@ -3,6 +3,21 @@
     <channel>
         <title>Peggo</title>
         <item>
+            <title>0.7.1</title>
+            <pubDate>Mon, 14 Dec 2026 20:01:25 -0600</pubDate>
+            <link>https://66labs.dev/apps/peggo</link>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://dl.66labs.dev/Peggo/Peggo-0.7.1.html</sparkle:releaseNotesLink>
+            <enclosure url="https://dl.66labs.dev/Peggo/Peggo-0.7.1.dmg" length="7038550" type="application/octet-stream" sparkle:edSignature="q3AP3D7xj2fn3BU4Wf+3MaUwx/++BfsrSDnWPmUBWS4+d5ukPNnBedWH6wYo/TDMqyPywoULB3fTunycMRKoCA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://dl.66labs.dev/Peggo/Peggo17-16.delta" sparkle:deltaFrom="16" length="1952594" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FE335uWSbn3ruLV2OHbxSTBkG30R20BWY++jCHLBuKTYJsYbNkwaSKkBkAU88Eoi7qEfBLMWOO3S2l8CQTRaDg=="/>
+                <enclosure url="https://dl.66labs.dev/Peggo/Peggo17-15.delta" sparkle:deltaFrom="15" length="2341218" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LN75B7GkaWm2jhW12MBw0kkUAOwmOE5GhCsFO4ZkwW5mEpUjUgLvOPpMEkGrbSyQlozrtGaYnD/X2RTFWdVqCA=="/>
+                <enclosure url="https://dl.66labs.dev/Peggo/Peggo17-14.delta" sparkle:deltaFrom="14" length="2341746" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="213s9e6vFSoH1rn5JkJTwO2Nadw0OWM9rJ+XQpFVuMff/q76fsaM7cB7wFczlk5eW5mfG7D3GXxV1y6Ft5orDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.7.0</title>
             <pubDate>Mon, 23 Nov 2026 09:08:50 -0600</pubDate>
             <link>https://66labs.dev/apps/peggo</link>
@@ -11,11 +26,6 @@
             <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
             <sparkle:releaseNotesLink>https://dl.66labs.dev/Peggo/Peggo-0.7.0.html</sparkle:releaseNotesLink>
             <enclosure url="https://dl.66labs.dev/Peggo/Peggo-0.7.0.dmg" length="5206659" type="application/octet-stream" sparkle:edSignature="STCkzvHLqMd1De9W34ch8DarFFgdRJS9V9ScFGYEqtA/xtvQj18L+vNylYzT0xOLhxHvQlHPlEjU7ZKyGaOrAA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://dl.66labs.dev/Peggo/Peggo16-15.delta" sparkle:deltaFrom="15" length="408146" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tkngsvBAWXERQkztjcBnseZqUmEv9zFyss1X2bUmkID1DuLwQqgVhY/RiglWv1xUYGBVVTafn+1XStNEosKLDg=="/>
-                <enclosure url="https://dl.66labs.dev/Peggo/Peggo16-14.delta" sparkle:deltaFrom="14" length="408058" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="S+KX8YH0Cav6ejq3s45AZ9cWRlmHQH+Xu86CLsY4pUnxYDL57GTNg/fJwFqYAAIfjZSv1YCHvxeRlA00v/kQDA=="/>
-                <enclosure url="https://dl.66labs.dev/Peggo/Peggo16-13.delta" sparkle:deltaFrom="13" length="418346" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4jjWjgxDA7XR6M2WkT/7B58SkpMC0EVOgFK30vFKQjUP+4qNTgVRwrC1F4a3sggv89zZc1QoDupeZaCG65LDAg=="/>
-            </sparkle:deltas>
         </item>
         <item>
             <title>0.6.2</title>
@@ -26,16 +36,6 @@
             <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
             <sparkle:releaseNotesLink>https://dl.66labs.dev/Peggo/Peggo-0.6.2.html</sparkle:releaseNotesLink>
             <enclosure url="https://dl.66labs.dev/Peggo/Peggo-0.6.2.dmg" length="5207696" type="application/octet-stream" sparkle:edSignature="htYCyh3sOCN6a5UhmLqoTutTuzzL3GfmpNtt7aQR0b5Q1f54Qs8FUBHiKHbdu5BzlnZ0FM11F7XS2jb8boLFCw=="/>
-        </item>
-        <item>
-            <title>0.6.1</title>
-            <pubDate>Tue, 10 Nov 2026 18:43:49 -0600</pubDate>
-            <link>https://66labs.dev/apps/peggo</link>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://dl.66labs.dev/Peggo/Peggo-0.6.1.html</sparkle:releaseNotesLink>
-            <enclosure url="https://dl.66labs.dev/Peggo/Peggo-0.6.1.dmg" length="5207223" type="application/octet-stream" sparkle:edSignature="mqLwl2XmHo5j3y1Y+Yp/0o41zwquWHKqnE6zW5YL+BpDJxbVAhWpKzt0eEAgDOhvdVAieYZEgVLfBTEMyixyCA=="/>
         </item>
     </channel>
 </rss>
