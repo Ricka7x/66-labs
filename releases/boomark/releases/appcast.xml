@@ -3,6 +3,21 @@
     <channel>
         <title>Boomark</title>
         <item>
+            <title>0.10.1</title>
+            <pubDate>Mon, 14 Dec 2026 20:03:29 -0600</pubDate>
+            <link>https://66labs.dev/apps/boomark</link>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>0.10.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://dl.66labs.dev/Boomark/Boomark-0.10.1.html</sparkle:releaseNotesLink>
+            <enclosure url="https://dl.66labs.dev/Boomark/Boomark-0.10.1.dmg" length="4908738" type="application/octet-stream" sparkle:edSignature="WX8pIppv4J3eOeyevB8Q8w7VbbkG7cqMUur8ngLe6G0LoYYnKrokDMaYDibvsYNusFtPI3l/4hABXOJ4ptOSAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://dl.66labs.dev/Boomark/Boomark28-27.delta" sparkle:deltaFrom="27" length="1735334" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="38w3rc12hZnSrzb8W/6z5DSXez0LIbseLQP/VvbcZGpd26rlqiFCG5nyd4WpIeWaF6d6cPxr6AL47j0q/I2EAA=="/>
+                <enclosure url="https://dl.66labs.dev/Boomark/Boomark28-26.delta" sparkle:deltaFrom="26" length="1974142" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="h4tnKVQLJ9GBcls6PsFhRrX7p8INaDDfNg5AdpSgXqpVMXJky/vM5lc7jsEOxHTJjOsptedDrviL9HZEJT0JDg=="/>
+                <enclosure url="https://dl.66labs.dev/Boomark/Boomark28-25.delta" sparkle:deltaFrom="25" length="1973050" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="H6CXyQnHfV1qrPpAqwBnwWUqicvW2+Zjdm8Kx+K9cqa3a+ybh/Iq0KPViMbyZzkxR5+ed+jRXqhBLDiQe2/rCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.10.0</title>
             <pubDate>Mon, 23 Nov 2026 09:10:42 -0600</pubDate>
             <link>https://66labs.dev/apps/boomark</link>
@@ -11,11 +26,6 @@
             <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
             <sparkle:releaseNotesLink>https://dl.66labs.dev/Boomark/Boomark-0.10.0.html</sparkle:releaseNotesLink>
             <enclosure url="https://dl.66labs.dev/Boomark/Boomark-0.10.0.dmg" length="3140803" type="application/octet-stream" sparkle:edSignature="HB4GgoQCyrIRC4yCRkZb9s51sAv/dlUiz3j7TThyzuC3ZLFcYBZQvg85sEDRmdAs743PIxJE+u8BjkCgfp7qBA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://dl.66labs.dev/Boomark/Boomark27-26.delta" sparkle:deltaFrom="26" length="251174" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IMUSFXAmfthUDq/tCjSm47vUH/EOSsmnmq5SAjv8ukYbCriMbmCh8eGrLzNMNz9/kn9xUIIn0SSXZmtp8pPiBQ=="/>
-                <enclosure url="https://dl.66labs.dev/Boomark/Boomark27-25.delta" sparkle:deltaFrom="25" length="251206" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JY3z49XHiOegTSRgAdwto5QeGX4LiMbDtmQILlNkN0eLFgp0j7A9zgcIsuRyond/eYMf3hJ+j6DyExos13LHBQ=="/>
-                <enclosure url="https://dl.66labs.dev/Boomark/Boomark27-24.delta" sparkle:deltaFrom="24" length="321678" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rTLNfpACxSGI812Z/G7ZdUCUK8a6zUis1j8sanYdnHLATPeU5qGlhZOICyU1NzbT7XLUl3E1DnamozS//MsZAA=="/>
-            </sparkle:deltas>
         </item>
         <item>
             <title>0.9.7</title>
@@ -26,16 +36,6 @@
             <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
             <sparkle:releaseNotesLink>https://dl.66labs.dev/Boomark/Boomark-0.9.7.html</sparkle:releaseNotesLink>
             <enclosure url="https://dl.66labs.dev/Boomark/Boomark-0.9.7.dmg" length="3140922" type="application/octet-stream" sparkle:edSignature="kGIKSEUK0be8d1DJpcvBi8loKxQ7mrUHhuWwUQoiA9BqkE+RQjiD1fnQHCrCjIUZiiL6i2SxpfwdLTONo6NxDA=="/>
-        </item>
-        <item>
-            <title>0.9.6</title>
-            <pubDate>Tue, 10 Nov 2026 19:23:01 -0600</pubDate>
-            <link>https://66labs.dev/apps/boomark</link>
-            <sparkle:version>25</sparkle:version>
-            <sparkle:shortVersionString>0.9.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://dl.66labs.dev/Boomark/Boomark-0.9.6.html</sparkle:releaseNotesLink>
-            <enclosure url="https://dl.66labs.dev/Boomark/Boomark-0.9.6.dmg" length="3141025" type="application/octet-stream" sparkle:edSignature="q725/SCGMvVVLULUv/fSYDyPlzioP59Ect1D9RaMMwBedNyglJ6cfh30Ans85+UnvPV0P66df6pNwFq728BwCA=="/>
         </item>
         <item>
             <title>1.0</title>
