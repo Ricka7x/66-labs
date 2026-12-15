@@ -312,7 +312,7 @@ export const apps: App[] = [
       },
     },
     links: {
-      download: "https://dl.66labs.dev/Boomark/Boomark-0.10.0.dmg",
+      download: "https://dl.66labs.dev/Boomark/Boomark-0.10.1.dmg",
       purchase:
         "https://www.kelviq.com/buy/acc6cfb8-811f-48f7-a749-91be2dcb8d0f/?enabled=boomark-pro&plan_identifier=boomark-pro&charge_period=ONE_TIME",
       extensions: {
