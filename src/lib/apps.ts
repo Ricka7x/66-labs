@@ -240,7 +240,7 @@ export const apps: App[] = [
       },
     },
     links: {
-      download: "https://dl.66labs.dev/Peggo/Peggo-0.7.1.dmg",
+      download: "https://dl.66labs.dev/Peggo/Peggo-0.8.0.dmg",
       purchase:
         "https://www.kelviq.com/buy/84cbd1b8-4cfc-4aec-9dea-a9bb23d67a64/?enabled=peggo-pro&plan_identifier=peggo-pro&charge_period=ONE_TIME",
     },
