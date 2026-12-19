@@ -236,3 +236,5 @@ if [ -f "$ENV_LOCAL" ]; then
   # shellcheck source=/dev/null
   source "$ENV_LOCAL"
 fi
+# The checks run before the release (scripts/pre-release.sh); the release only confirms this commit passed them.
+TEST_COMMAND='scripts/pre-release.sh --verify'
