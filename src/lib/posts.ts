@@ -18,6 +18,8 @@ export interface Post {
   app?: App["slug"];
   /** Apps a general post covers: it's also listed on each of those apps' pages. */
   features: App["slug"][];
+  /** Absolute URL of the original when this post duplicates one on another site. */
+  canonical?: string;
   published: boolean;
   readingTime: number;
   content: string;
@@ -36,6 +38,7 @@ function readPost(file: string): Post {
     tags: data.tags ?? [],
     app: data.app && getApp(data.app) ? data.app : undefined,
     features: ((data.features ?? []) as string[]).filter((s) => getApp(s)),
+    canonical: typeof data.canonical === "string" ? data.canonical : undefined,
     published: data.published ?? false,
     readingTime: Math.max(1, Math.ceil(content.trim().split(/\s+/).length / 200)),
     content,

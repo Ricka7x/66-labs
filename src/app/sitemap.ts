@@ -25,7 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE}/apps/${app.slug}/help/`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.4 },
   ]);
 
-  const postRoutes: MetadataRoute.Sitemap = getPosts().map((post) => ({
+  const postRoutes: MetadataRoute.Sitemap = getPosts().filter((post) => !post.canonical).map((post) => ({
     url: `${SITE}/blog/${post.slug}/`,
     lastModified: new Date(`${post.date}T00:00:00Z`),
     changeFrequency: "monthly" as const,
