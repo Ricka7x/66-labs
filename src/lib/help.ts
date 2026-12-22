@@ -137,7 +137,7 @@ export const appHelp: Record<App["slug"], HelpSection[]> = {
       items: [
         {
           q: "Does Snapback work with Rectangle or Magnet?",
-          a: "Yes, side by side without conflicts. If you prefer your existing snapping tool, turn off Snapback's snapping in Settings so they don't overlap.",
+          a: "Yes, as long as the two apps don't use the same shortcuts. Change Snapback's shortcuts to different keys, or turn off its snapping in Settings and use it only as a workspace manager, so they don't overlap.",
         },
         {
           q: "Does it work with macOS Spaces?",

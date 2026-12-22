@@ -8,15 +8,45 @@ app: "snapback"
 published: true
 ---
 
-## macOS Built-In Window Snapping
+## Built-In Window Snapping on Mac
 
-macOS has had [basic window tiling](https://support.apple.com/guide/mac-help/use-tiled-windows-on-your-mac-mchlef287e5d/mac) since macOS Sequoia (macOS 15). Before that, the only built-in option was the green full-screen button. Here is what macOS offers natively:
+macOS has had [window tiling](https://support.apple.com/guide/mac-help/use-tiled-windows-on-your-mac-mchlef287e5d/mac) since Sequoia (macOS 15). Before that, the only built-in option was the green full-screen button. If you are on Sequoia or later, you get more than most people realize, including keyboard shortcuts.
 
-**Green button (hold):** Hover over the green button in the title bar. A menu appears with options to tile the window to the left or right half of the screen.
+### Keyboard shortcuts
 
-**Drag to edge (Sequoia only):** In macOS 15+, you can drag a window to the left or right edge of the screen to snap it to that half.
+These work in any app, no setup needed ([Apple's full list](https://support.apple.com/guide/mac-help/mchl9674d0b0/mac)). Fn is the Globe key on many newer keyboards.
 
-That is it. No thirds, no quarters, no keyboard shortcuts. For anything beyond basic left-right splitting, you need a third-party tool.
+| Action | Shortcut |
+|:---|:---|
+| Left half | Fn + Control + Left Arrow |
+| Right half | Fn + Control + Right Arrow |
+| Top half | Fn + Control + Up Arrow |
+| Bottom half | Fn + Control + Down Arrow |
+| Fill the screen | Fn + Control + F |
+| Center | Fn + Control + C |
+| Back to previous size | Fn + Control + R |
+| Active window left, next window right | Fn + Control + Shift + Left Arrow |
+
+The last row is handy when you want two windows side by side: it puts the current window on one side and the next one on the other. Add Shift with the other arrow keys to swap sides or stack them top and bottom.
+
+### With the mouse
+
+**Green button:** Hover over the green button in the title bar and pick a layout. Hold Option to see more.
+
+**Drag to an edge:** Drag a window to the left, right, or top edge and release when the highlight appears. Hold Option while dragging to snap into a corner.
+
+**Window menu:** In the menu bar, choose Window, then Move & Resize. The quarter layouts are listed there, along with the halves.
+
+### What it does not do
+
+macOS tiling covers halves, corners, fill, and center. It stops there:
+
+- **No thirds.** You cannot put a window in the left third or center third of the screen.
+- **No default shortcuts for corners.** The four quarter layouts have no keyboard shortcut out of the box.
+- **No custom positions.** Every layout is a fixed one. You cannot define your own sizes.
+- **No memory.** None of it remembers where your windows were. Disconnect a monitor and you start over.
+
+If halves and fill are enough for you, you may not need anything else. For thirds, custom spots, or getting a whole layout back, you need a third-party tool.
 
 ![Drag a window to snap it into place](/blog/snapback/snaps.webp)
 
@@ -28,42 +58,54 @@ Keyboard shortcuts are faster. You press a key combination and the window snaps 
 
 ## Snapback Window Snapping Shortcuts
 
-Snapback provides a full set of [window snapping shortcuts](/apps/snapback/help#shortcuts) that you can customize. Here are the defaults:
+Snapback provides a full set of [window snapping shortcuts](/apps/snapback/help#shortcuts) that you can customize. Here are the defaults. Every one is Control + Option plus a key, so they stay out of the way of the macOS shortcuts above.
 
 ### Halves
 
 | Action | Default Shortcut |
 |:---|:---|
-| Snap to left half | Customizable |
-| Snap to right half | Customizable |
-| Snap to top half | Customizable |
-| Snap to bottom half | Customizable |
+| Snap to left half | Control + Option + Left Arrow |
+| Snap to right half | Control + Option + Right Arrow |
+| Snap to top half | Control + Option + Up Arrow |
+| Snap to bottom half | Control + Option + Down Arrow |
 
 ### Thirds
 
 | Action | Default Shortcut |
 |:---|:---|
-| Snap to left third | Customizable |
-| Snap to center third | Customizable |
-| Snap to right third | Customizable |
+| Snap to left third | Control + Option + D |
+| Snap to center third | Control + Option + F |
+| Snap to right third | Control + Option + G |
+
+### Two Thirds
+
+| Action | Default Shortcut |
+|:---|:---|
+| Snap to left two thirds | Control + Option + E |
+| Snap to center two thirds | Control + Option + R |
+| Snap to right two thirds | Control + Option + T |
 
 ### Quarters
 
 | Action | Default Shortcut |
 |:---|:---|
-| Snap to top-left quarter | Customizable |
-| Snap to top-right quarter | Customizable |
-| Snap to bottom-left quarter | Customizable |
-| Snap to bottom-right quarter | Customizable |
+| Snap to top-left quarter | Control + Option + U |
+| Snap to top-right quarter | Control + Option + I |
+| Snap to bottom-left quarter | Control + Option + J |
+| Snap to bottom-right quarter | Control + Option + K |
 
 ### Other Positions
 
 | Action | Default Shortcut |
 |:---|:---|
-| Maximize window | Customizable |
-| Center window | Customizable |
-| Move to next display | Customizable |
-| Restore workspace | Customizable |
+| Maximize window | Control + Option + Return |
+| Center window | Not set by default |
+| Move to next display | Control + Option + Command + Right Arrow |
+| Move to previous display | Control + Option + Command + Left Arrow |
+| Save workspace | Control + Option + S |
+| Restore a workspace | Set a shortcut on each workspace |
+
+If you are coming from Magnet or Rectangle, these will look familiar. The defaults follow the same Control + Option layout those apps use, so your muscle memory carries over. One catch: two apps registering the same shortcuts will collide. If you are switching, quit the old app. If you want to run both, either change Snapback's shortcuts to different keys, or turn off its snapping in Settings and use it only as a workspace manager.
 
 All shortcuts are configurable in Snapback Settings under the Hotkeys section. Pick combinations that do not conflict with your other apps.
 
@@ -94,7 +136,7 @@ Beyond individual window snapping, Snapback supports layout shortcuts that arran
 | Thirds | Three columns, equal width |
 | Full | One window fills the display |
 
-Hit a layout shortcut and every open window jumps into a predefined grid. No dragging. No resizing. Useful when you open a fresh set of apps and want them organized instantly.
+Hit a layout shortcut and the windows you have open take the layout's slots, whether that is one window or several. No dragging. No resizing. Useful when you open a fresh set of apps and want them organized instantly.
 
 ![Predefined window layouts](/blog/snapback/layouts.webp)
 
@@ -137,7 +179,7 @@ Here are shortcut setups that work well for specific workflows:
 
 | Tool | Snapping Shortcuts | Customizable | Layout Shortcuts | Workspace Restore |
 |:---|:---|:---|:---|:---|
-| macOS native | None (drag only) | No | No | No |
+| macOS native (Sequoia+) | Halves, fill, center | Limited | Two windows side by side | No |
 | [Rectangle](https://github.com/rxhanson/Rectangle) | Yes | Yes | No | No |
 | Magnet | Yes | Limited | No | No |
 | BetterTouchTool | Yes | Yes | No | No |
@@ -161,7 +203,7 @@ If a shortcut conflicts with another app, Snapback will warn you. You can also c
 
 **Use shortcuts for your top three positions.** You probably snap most windows to the same two or three positions. Assign shortcuts to those and use drag-to-snap for everything else.
 
-**Combine with workspace shortcuts.** Individual snapping is useful, but workspace shortcuts are more powerful. Save your ideal layout once, then restore it with one shortcut instead of snapping each window individually.
+**Combine with workspace shortcuts.** Individual snapping is useful, but workspace shortcuts are more powerful. Save your ideal layout once, then restore it with one shortcut instead of snapping each window individually. Here is [how to save and restore window layouts on a Mac](/blog/save-and-restore-window-layouts-on-mac).
 
 **Practice for a day.** The first day with new shortcuts feels awkward. By the second day, they become muscle memory. Give it 48 hours before deciding if a shortcut works for you.
 

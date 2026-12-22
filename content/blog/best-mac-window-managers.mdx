@@ -10,7 +10,7 @@ published: true
 
 ## Why You Need a Window Manager
 
-macOS gives you two options for window management: drag windows around manually, or use the green button to go full screen. Neither is great if you work with more than two apps at once.
+macOS Sequoia added basic tiling: halves, corners, fill, and center, with Fn + Control shortcuts for most of them (the [full list is in our shortcuts guide](/blog/mac-window-snapping-shortcuts-guide)). Before Sequoia, you only had the green button. Even now there are no thirds, no custom positions, and nothing that remembers a layout, so if you work with more than two apps at once you will want something more.
 
 A window manager fixes this. It lets you snap windows into position, create repeatable layouts, and switch between different setups without dragging anything. If you spend more than a few hours a day on your Mac, a window manager pays for itself in the first week.
 
@@ -34,11 +34,13 @@ Read the [full Snapback vs Rectangle comparison](/blog/snapback-vs-rectangle) if
 
 ### Magnet
 
-[Magnet](https://apps.apple.com/us/app/magnet/id441258766) is the paid alternative to Rectangle. It lives in the Mac App Store, costs about $3, and offers similar snapping functionality. The interface is slightly more polished, and it includes a few extra features like window stacking and moving windows between displays.
+[Magnet](https://apps.apple.com/us/app/magnet/id441258766) is the paid alternative to Rectangle. It lives in the Mac App Store, costs $4.99, and offers similar snapping functionality. The interface is slightly more polished, and it includes a few extra features like window stacking and moving windows between displays.
 
 **Best for:** People who prefer App Store purchases and want a polished UI.
 
 **Limitations:** Same core limitation as Rectangle. It snaps windows but does not save or restore layouts.
+
+**Magnet or Snapback?** Snapback does what Magnet does for snapping: keyboard shortcuts, dragging a window to an edge or corner, and halves, thirds and quarters across multiple displays. The main thing Magnet has that Snapback's snapping does not is custom commands, where you define your own snap positions. Snapback's layouts are a different thing: a layout is a set of slots, and whichever windows you have open, one or several, fill those slots. What Snapback adds on top is saved workspaces.
 
 ### BetterTouchTool
 
@@ -76,6 +78,8 @@ Read the [full Snapback vs Rectangle comparison](/blog/snapback-vs-rectangle) if
 
 Snapback does everything the others do for window snapping, but adds the one feature none of them have: full workspace restoration. Save your entire Mac layout (every app, every window position, every display) with one shortcut. Restore it with another. Even after closing apps, restarting, or disconnecting monitors.
 
+If you are coming from Rectangle or Magnet, the default shortcuts are the same Control + Option keys, so there is nothing to relearn.
+
 **Best for:** Anyone who switches between different work setups throughout the day and wants them to persist.
 
 **Limitations:** macOS 14.2+ only. Apple Silicon only. Relatively new, so the feature set is still growing.
@@ -102,7 +106,7 @@ None of this is a one-to-one port of FancyZones. macOS window management works d
 | Multi-display aware | Partial | Partial | Yes | Yes | Yes | Yes | Yes |
 | Layouts survive restarts | No | No | No | No | No | No | Yes |
 | Requires disabling SIP | No | No | No | No | No | Yes (full features) | No |
-| Price | Free | ~$3 | ~$10 | Free | Free | Free | Free |
+| Price | Free | $4.99 | ~$10 | Free | Free | Free | Free |
 | GUI configuration | Yes | Yes | Yes | No | No | No | Yes |
 
 ## Which One Should You Use?
@@ -113,11 +117,11 @@ None of this is a one-to-one port of FancyZones. macOS window management works d
 
 **If you want to customize everything:** BetterTouchTool. It does more than window management, but that is the point.
 
-**If you want to save and restore full layouts:** [Snapback](/apps/snapback). No other tool on this list does this, including AeroSpace and yabai, which both forget everything on restart. You can also run Snapback alongside any of the others without conflicts.
+**If you want to save and restore full layouts:** [Snapback](/apps/snapback). No other tool on this list does this, including AeroSpace and yabai, which both forget everything on restart. You can also run Snapback alongside the others if you change its shortcuts or turn off its snapping.
 
 ## Can You Use Multiple Window Managers Together?
 
-Yes. Snapback works alongside Rectangle, Magnet, BetterTouchTool, and others without conflicts. You can use one tool for snapping and Snapback for workspace restoration. Many people do exactly this.
+Yes. Snapback works alongside Rectangle, Magnet, BetterTouchTool, and others. You can use one tool for snapping and Snapback for workspace restoration. Many people do exactly this. Just avoid two apps using the same shortcuts: either change Snapback's shortcuts to different keys, or turn off its snapping in Settings and use it only as a workspace manager.
 
 The only combination to avoid is running two tiling window managers at the same time. Amethyst, AeroSpace, and yabai will fight each other for control.
 

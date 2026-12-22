@@ -1,0 +1,82 @@
+---
+title: "How to Save and Restore Window Layouts on Mac"
+description: "macOS does not remember where your windows go. Here is how to save a window layout on a Mac and bring it back with one shortcut, even after unplugging a monitor."
+date: "2026-12-22"
+author: "Snapback Team"
+tags: ["window layout", "workspaces", "macOS", "restore windows", "productivity"]
+app: "snapback"
+published: true
+---
+
+## Can a Mac Save Your Window Layout?
+
+Not by itself. macOS remembers some things between sessions, like which apps were open, but it does not remember where each window sat or how big it was. Close a few apps, plug in a monitor, or restart, and you are back to dragging windows into place.
+
+There are three ways to deal with it, depending on how much effort you want to spend.
+
+## Option 1: Do It By Hand
+
+Open the apps you need, drag each window where you want it, and resize it. macOS has [built-in tiling](/blog/mac-window-snapping-shortcuts-guide) since Sequoia, which makes the dragging faster, and Fn + Control shortcuts help with halves and fill.
+
+This is fine if you only do it once a day. If you switch between setups, or dock and undock a laptop, you will repeat the same twenty drags every time.
+
+## Option 2: Write a Script
+
+A quick search turns up plenty of AppleScript and shell scripts on GitHub that position specific apps at fixed coordinates. They work, and they are free.
+
+The catch is upkeep. A script needs the exact app names and screen sizes, and it does not know what to do when a display is missing or a different monitor is plugged in. You end up maintaining it every time your setup changes.
+
+## Option 3: Use a Window Manager That Saves Layouts
+
+This is what I built Snapback for. A workspace is a saved snapshot of your open apps: where each window is, how big it is, and which display it is on. You set the screen up once, save it, and restore it whenever you want.
+
+![Saved workspaces with multiple configurations](/blog/snapback/workspaces.webp)
+
+### How to save a layout in Snapback
+
+1. Arrange your apps the way you want them. Use [snapping](/blog/mac-window-snapping-shortcuts-guide) to get exact positions.
+2. Click the Snapback icon in the menu bar and choose New Workspace.
+3. Give it a name, such as "Dev Mode" or "Design".
+
+You can save as many workspaces as you like and name each one for what you are doing.
+
+### How to restore it
+
+Pick the workspace from the menu bar, or press its shortcut. Every app goes back to its saved position. Apps that you closed are reopened.
+
+<Video src="/apps/snapback/restore.mp4" autoPlay />
+
+## What Happens When a Display Is Missing
+
+This is where scripts usually fall over. If you saved a layout with two monitors and restore it with one, windows that belonged to the missing display are skipped. Nothing piles up on your laptop screen. Plug the second monitor back in, restore again, and the full layout returns.
+
+If you want the longer version of this, see [what to do when windows scatter after unplugging a monitor](/blog/restore-mac-window-layout-disconnecting-monitor).
+
+## Keeping Some Apps Out of It
+
+Not every app belongs in a saved layout. You can add any app to an ignore list in the settings, and Snapback will stop tracking and restoring it.
+
+## Free or Pro?
+
+Saving and restoring layouts is part of the free version. There is no account and no trial. Pro adds things like custom layouts and smart launchers, but you do not need it for any of the above. The [free vs Pro comparison](/blog/free-vs-pro) has the full list.
+
+## Questions
+
+**Does macOS save window positions?**
+It restores some apps' windows after a restart, but it does not save a layout you can bring back on demand, and it does not put windows back after a display is disconnected.
+
+**Will it work with multiple monitors?**
+Yes. Workspaces capture window positions across all connected displays, and restore them to where they were.
+
+**What if I use a different monitor than usual?**
+Snapback recalculates and maps windows to the displays that are connected.
+
+**Can I have more than one saved layout?**
+Yes. You can create as many named workspaces as you need and switch between them.
+
+**Do I need to pay for this?**
+No. Saving and restoring layouts is free.
+
+---
+
+Download Snapback from the [homepage](/apps/snapback) to try it, or read the [Help Center](/apps/snapback/help#workspaces) for the full walkthrough.
