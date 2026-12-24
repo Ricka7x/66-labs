@@ -163,11 +163,12 @@ export const appHelp: Record<App["slug"], HelpSection[]> = {
       items: [
         {
           q: "How do I activate my Pro license?",
-          a: "Open Settings from the menu bar, go to the License tab, paste the key from your confirmation email and press Activate. Keys look like XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX.",
+          a: "Open Settings from the menu bar, go to the License tab, paste the key from your confirmation email and press Activate. Paste the whole key, dashes included.",
         },
         {
           q: "I lost my license key. How do I get it back?",
-          a: "It's in the order confirmation email from Kelviq, our payment provider. If a license is already active, the License tab has a Copy button next to your key.",
+          a: "Open your purchases page and sign in with the email you bought with. Kelviq, our payment provider, emails you a one-time code, and your license key is there under your Snapback order. If you no longer have access to that email, write to support@66labs.dev.",
+          link: { href: "https://portal.kelviq.com/66labs/", label: "See my purchases and license" },
         },
         {
           q: "How do I move my license to a new Mac?",
@@ -191,7 +192,8 @@ export const appHelp: Record<App["slug"], HelpSection[]> = {
         },
         {
           q: "Where's my invoice or receipt?",
-          a: "Kelviq emails your receipt when you buy. If you cannot find it, email support@66labs.dev from the address you bought with.",
+          a: "They are on your purchases page. Sign in with the email you bought with, open your Snapback order, and go to Invoices.",
+          link: { href: "https://portal.kelviq.com/66labs/", label: "See my purchases and invoices" },
         },
       ],
     },
