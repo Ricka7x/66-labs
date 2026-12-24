@@ -25,7 +25,7 @@ new app can be onboarded the same way without re-deriving any of it.
 | `66labs.dev` | App catalog | GitHub Pages | `66-studio` |
 | `dl.66labs.dev` | Release downloads + appcasts | Cloudflare R2 (custom domain) | n/a (R2 bucket `app-releases`) |
 | `snapbackapp.com` | Snapback's own marketing site | GitHub Pages | `snapback-web` |
-| `store.66labs.dev` | Checkout pages | Lemon Squeezy (hosted) | n/a |
+| `www.kelviq.com` | Checkout pages | Kelviq (hosted) | n/a |
 
 Both `66-studio` and `snapback-web/web` are static Next.js exports
 (`output: "export"` in `next.config.ts`), deployed by near-identical GitHub
@@ -146,21 +146,16 @@ why that's intentional and how those installs self-migrate.
 
 ## 7. Payments
 
-Lemon Squeezy, one store (id `223535`) shared across apps, checkout links
-of the form `https://store.66labs.dev/checkout/buy/<uuid>`. The API key
-lives in the macOS Keychain under the service name `lemonsqueezy-api`,
-referenced (never duplicated) from `ops/config/*.json`:
+Kelviq sells and licenses every app, as merchant of record. Checkout links have
+the form `https://www.kelviq.com/buy/<uuid>/?enabled=<plan>` and are listed per
+app in `src/lib/apps.ts` (Snapback's own site has its link in
+`web/src/lib/constants.ts`). The apps activate and validate license keys against
+Kelviq's license API. Peggo and Boomark define their products in a
+`kelviq.config.ts` in their own repo.
 
-```json
-{
-  "lemonsqueezy_store_id": "223535",
-  "lemonsqueezy_key_keychain": "lemonsqueezy-api"
-}
-```
-
-66labs.dev has no store of its own yet; its own `ops/config/66labs.json`
-points at the same Snapback store as a placeholder (flagged in that file's
-own `_note` field) until one exists.
+Lemon Squeezy was the previous provider and closes on March 31, 2027. Older
+Snapback orders were placed there and their licenses were moved to Kelviq. Set up
+nothing new on it.
 
 ## 8. Analytics and ops tooling
 
@@ -174,8 +169,8 @@ under `ops/config/`:
   "site_url": "sc-domain:snapbackapp.com",
   "ga4_property": "properties/539004498",
   "ga4_key_path": "ops-secrets/ga4-reader-snapback.json",
-  "lemonsqueezy_store_id": "223535",
-  "lemonsqueezy_key_keychain": "lemonsqueezy-api"
+  "kelviq_products": ["snapback-pro-upgrade"],
+  "kelviq_key_keychain": "kelviq-server-api"
 }
 ```
 
@@ -185,8 +180,9 @@ Scripts in `ops/scripts/`:
   property.
 - `gsc_snapshot.py`: Search Console query snapshot (impressions, CTR,
   position) for that project's site.
-- `sales_pulse.py`: Lemon Squeezy sales digest, API key pulled from the
-  keychain via `lemonsqueezy_key_keychain`.
+- `sales_pulse.py`: sales digest from Kelviq's orders, imported Lemon Squeezy
+  orders included (key pulled from the keychain via `kelviq_key_keychain`).
+  `kelviq_products` limits it to one app; without it every app is counted.
 
 Each invoked with `--project <slug>`, reading `ops/config/<slug>.json`.
 `ops/docs/philosophy.md` has the house rules this tooling follows (no
@@ -206,7 +202,7 @@ Nothing secret is ever committed. The pattern is always: commit a
 | Cloudflare API token | Exported shell env var | `CLOUDFLARE_API_TOKEN` (never in any `config.sh`) |
 | Sparkle private key | macOS Keychain | per-app account name (`SPARKLE_ACCOUNT`) |
 | Notarization credentials | macOS Keychain | `NOTARY_PROFILE="snapback-notary"` |
-| Lemon Squeezy API key | macOS Keychain | service name `lemonsqueezy-api` |
+| Kelviq production Server API Key (for `sales_pulse.py`) | macOS Keychain | service name `kelviq-server-api`, account `studio-ops` |
 | GA4 service account | Gitignored JSON file | `ops-secrets/ga4-reader-<project>.json` |
 
 Machine-specific overrides (custom `SPARKLE_BIN` paths, a different
@@ -253,10 +249,10 @@ app-specific values live only in each app's own `config.sh` or
    one), `CATALOG_FILE`/`CATALOG_APP_SLUG` pointing at `src/lib/apps.ts`.
 4. Add the app's entry to `src/lib/apps.ts` (copy an existing app's shape).
 5. Add `ops/config/<app>.json` with a GA4 property and Search Console site
-   for the app (new GA4 property, new verified GSC site); reuse the shared
-   Lemon Squeezy store and keychain item unless the app needs its own
-   store.
-6. Run `build-and-release.sh` once by hand to confirm the whole chain
+   for the app (new GA4 property, new verified GSC site).
+6. Create the app's product and plan in Kelviq and put its checkout link in
+   `src/lib/apps.ts`.
+7. Run `build-and-release.sh` once by hand to confirm the whole chain
    (build, notarize, DMG, appcast, R2 upload, cache purge, catalog update,
    git tag/push) before relying on it.
 
