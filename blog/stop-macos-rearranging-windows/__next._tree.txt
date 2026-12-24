@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/0p1zu3mkb9r-4.css","style"]
+:HL["/_next/static/media/412d22d82d9fccc4-s.p.1jake7ccbq8_p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/53897e768d329f66-s.p.3t6q91iet4nsy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/Geist_Variable-s.p.0mrjj4bg00-he.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"stop-macos-rearranging-windows","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"blog","h":131136,"c":"$Q2"}]]
+0:{"b":"4W7BiQyjw7VtowIw7OZlO","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
