@@ -167,7 +167,7 @@ export const appHelp: Record<App["slug"], HelpSection[]> = {
         },
         {
           q: "I lost my license key. How do I get it back?",
-          a: "It's in the order confirmation email from Kelviq, our payment provider (from Lemon Squeezy if you bought before the move). If you bought on Lemon Squeezy you can also sign in at app.lemonsqueezy.com/my-orders with the email you bought with, until it closes on March 31, 2027. If a license is already active, the License tab has a Copy button next to your key.",
+          a: "It's in the order confirmation email from Kelviq, our payment provider. If a license is already active, the License tab has a Copy button next to your key.",
         },
         {
           q: "How do I move my license to a new Mac?",
@@ -186,12 +186,12 @@ export const appHelp: Record<App["slug"], HelpSection[]> = {
           a: "No. Snapback Pro is a one-time purchase and the license doesn't expire.",
         },
         {
-          q: "Lemon Squeezy is closing. Do I need to do anything?",
-          a: "Update Snapback to the latest version and that is all. Your license keeps working, your key stays the same, and you do not need to buy anything again. The first time the new version opens, it moves your license to Kelviq, our new payment provider, by itself. If you do not update, Pro keeps working for a while but stops verifying after Lemon Squeezy closes on March 31, 2027.",
+          q: "I bought Pro a while ago. Do I need to do anything?",
+          a: "Update Snapback to the latest version and that is all. Your license keeps working, your key stays the same, and you do not need to buy anything again. The first time the new version opens, it moves your license to Kelviq, our payment provider, by itself. If you stay on a version older than 0.50.0, Pro keeps working for a while but stops verifying after March 31, 2027.",
         },
         {
           q: "Where's my invoice or receipt?",
-          a: "Kelviq emails your receipt when you buy. Orders placed on Lemon Squeezy are at app.lemonsqueezy.com/my-orders until it closes on March 31, 2027.",
+          a: "Kelviq emails your receipt when you buy. If you cannot find it, email support@66labs.dev from the address you bought with.",
         },
       ],
     },
@@ -339,7 +339,7 @@ export const labHelp: HelpSection = {
     },
     {
       q: "Who handles payments?",
-      a: "Paid licenses are sold through Kelviq. Earlier Snapback orders were placed through Lemon Squeezy, which is closing down on March 31, 2027, and their licenses were moved to Kelviq. The provider processes the payment and emails you your key and receipt.",
+      a: "Paid licenses are sold through Kelviq, who processes the payment and emails you your key and receipt.",
     },
     {
       q: "Do I need a 66 labs account?",
