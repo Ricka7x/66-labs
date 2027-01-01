@@ -136,8 +136,8 @@ export const apps: App[] = [
       },
       {
         title: "Right there in the menu bar",
-        body: "Every snap one click away, with its shortcut printed next to it for when you're ready to go keyboard-only.",
-        image: { src: "/apps/snapback/features/menu.webp", alt: "Snapback's menu bar menu listing every snap and workspace with its shortcut", aspect: "1732 / 1154" },
+        body: "Snap positions and your own layouts as icons, your workspaces right below. One click away.",
+        image: { src: "/apps/snapback/features/menu.webp", alt: "Snapback's menu bar menu with snap positions and layouts as icons, and saved workspaces", aspect: "792 / 982" },
       },
       {
         title: "No mystery moves",
@@ -150,7 +150,7 @@ export const apps: App[] = [
       src: "/apps/snapback/restore",
       title: "Save once. Restore everything.",
       caption: "One shortcut and every app, window and display snaps back to exactly where it was.",
-      aspect: "1920 / 1080",
+      aspect: "1464 / 950",
     },
     pricing: {
       free: "Free to download",
@@ -158,9 +158,11 @@ export const apps: App[] = [
         price: "$9.99",
         note: "one-time",
         perks: [
+          "Loops: step through a few apps, each filling the screen",
           "Command palette for every window action",
           "Spaces and custom layouts",
-          "Adaptive resize: the rest of the windows follow",
+          "Layout Lock: resize one window and the rest follow",
+          "Free for 14 days, no card or account",
           "Themes, including Catppuccin, Dracula and Nord",
         ],
       },

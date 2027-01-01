@@ -187,6 +187,10 @@ export const appHelp: Record<App["slug"], HelpSection[]> = {
           a: "No. Snapback Pro is a one-time purchase and the license doesn't expire.",
         },
         {
+          q: "Can I try Pro before buying?",
+          a: "Yes. Click “Start free trial” in the app, beside any Upgrade to Pro button. You get all of Pro for 14 days, with no card or account. When it ends, what you made is kept and comes back if you buy.",
+        },
+        {
           q: "I bought Pro a while ago. Do I need to do anything?",
           a: "Update Snapback to the latest version and that is all. Your license keeps working, your key stays the same, and you do not need to buy anything again. The first time the new version opens, it moves your license to Kelviq, our payment provider, by itself. If you stay on a version older than 0.50.0, Pro keeps working for a while but stops verifying after March 31, 2027.",
         },
