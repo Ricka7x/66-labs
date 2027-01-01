@@ -3,6 +3,21 @@
     <channel>
         <title>Snapback</title>
         <item>
+            <title>1.0.0</title>
+            <pubDate>Fri, 01 Jan 2027 16:31:43 -0600</pubDate>
+            <link>https://snapbackapp.com</link>
+            <sparkle:version>121</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.4</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://dl.66labs.dev/Snapback/Snapback-1.0.0.html</sparkle:releaseNotesLink>
+            <enclosure url="https://dl.66labs.dev/Snapback/Snapback-1.0.0.dmg" length="11028555" type="application/octet-stream" sparkle:edSignature="+RRbDZ3oa9Lp9kY8OJE6wWDcdgzjtyESC0KI63voAPc2yPvzi/xVV1R0oD2bWhM/E0+7LcbG1K3pbIzEhFxaCQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://dl.66labs.dev/Snapback/Snapback121-120.delta" sparkle:deltaFrom="120" length="6688430" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XhM+SQ4EEN+vZgPpHTt/aw3AXuvag3uo3avMJ+j/6wUPMYD29igREIfHe8/UjbAFP+mATKjtu7kVqOagoRJFCw=="/>
+                <enclosure url="https://dl.66labs.dev/Snapback/Snapback121-119.delta" sparkle:deltaFrom="119" length="6724602" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ynmA03fIwUTJDszgMSVQPnO4zB09xItxJ1sDRzsJLablFskAdCZrr9hCTij0aBjTRi66+haYXb5C/xP/1KG+BA=="/>
+                <enclosure url="https://dl.66labs.dev/Snapback/Snapback121-118.delta" sparkle:deltaFrom="118" length="6723350" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6h9qiGl+GzYenz5ZAaeMyYPH6ym6fnWXJWPI0oQ5JJAC3RBFzw/HJLuehe1a5uydW/6YaTApzQmjpevp0eyHDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.51.0</title>
             <pubDate>Wed, 16 Dec 2026 09:54:29 -0600</pubDate>
             <link>https://snapbackapp.com</link>
@@ -11,11 +26,6 @@
             <sparkle:minimumSystemVersion>12.4</sparkle:minimumSystemVersion>
             <sparkle:releaseNotesLink>https://dl.66labs.dev/Snapback/Snapback-0.51.0.html</sparkle:releaseNotesLink>
             <enclosure url="https://dl.66labs.dev/Snapback/Snapback-0.51.0.dmg" length="8542178" type="application/octet-stream" sparkle:edSignature="pVuoYRl/1nN9T6rAm0DcrDlMy4Rn7Jdig0KAHPAvHLKb9/kS9PDrX733/mMUB8/RfIYeAQSInfYjYwnSGs6DCA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://dl.66labs.dev/Snapback/Snapback120-119.delta" sparkle:deltaFrom="119" length="784014" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8q4HSrDrouCSEAbVQJQqaLZoUncEXmhnnTANKLPKuy81r+rVQLgbbBZIGkXqN3mx2vlNkX97TmUFmPot7YW2DQ=="/>
-                <enclosure url="https://dl.66labs.dev/Snapback/Snapback120-118.delta" sparkle:deltaFrom="118" length="787198" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RiYDrsfzvMvGRBLyL32hb2R1PlpnU++gtiYBKplfokrFL6s4YLTANl4LOPQukit9flG9zYLYXPIxcW2pxf6HAA=="/>
-                <enclosure url="https://dl.66labs.dev/Snapback/Snapback120-117.delta" sparkle:deltaFrom="117" length="794086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DJdXbwGdCjm0yxOwI0mMMp7Nl0EyrHkJVLcuZxsQXJzhmmU5uoACGbtjG6rO2IyLg+334LHVMFHJVsjOSiuuAQ=="/>
-            </sparkle:deltas>
         </item>
         <item>
             <title>0.50.2</title>
@@ -26,16 +36,6 @@
             <sparkle:minimumSystemVersion>12.4</sparkle:minimumSystemVersion>
             <sparkle:releaseNotesLink>https://dl.66labs.dev/Snapback/Snapback-0.50.2.html</sparkle:releaseNotesLink>
             <enclosure url="https://dl.66labs.dev/Snapback/Snapback-0.50.2.dmg" length="8502490" type="application/octet-stream" sparkle:edSignature="wn57vtUcYK9SrkiVFQqdk5b1/53dTa2ctZVntMucFYWPiqENoWCKGR5NQtTpQdYFnltJYyAKrmIh3IXJArDsDQ=="/>
-        </item>
-        <item>
-            <title>0.50.1</title>
-            <pubDate>Mon, 23 Nov 2026 12:07:48 -0600</pubDate>
-            <link>https://snapbackapp.com</link>
-            <sparkle:version>118</sparkle:version>
-            <sparkle:shortVersionString>0.50.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.4</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://dl.66labs.dev/Snapback/Snapback-0.50.1.html</sparkle:releaseNotesLink>
-            <enclosure url="https://dl.66labs.dev/Snapback/Snapback-0.50.1.dmg" length="8502461" type="application/octet-stream" sparkle:edSignature="EX+IoB6xbRaEE429fvnF91/3FLreRvNAD1wLKMUryTskrIZgHCSDIKRC45/z2xUU2TG4fpraZg0OaPe++mRWAA=="/>
         </item>
     </channel>
 </rss>
