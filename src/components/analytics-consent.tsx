@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import Clarity from "@microsoft/clarity";
+import { analyticsChoice, countryFromTrace, needsConsent } from "../lib/consent-region";
 
 const GA_MEASUREMENT_ID = "G-53S1NP5SF6";
 const CLARITY_PROJECT_ID = "yrnkerysvr";
@@ -46,9 +47,19 @@ function writeChoice(choice: Choice) {
   window.dispatchEvent(new Event(CHANGE_EVENT));
 }
 
-/** The saved choice, else "denied" if the browser sends Global Privacy Control, else null (ask). */
-function currentChoice(): Choice | null {
-  return readChoice() ?? memoryChoice ?? (navigator.globalPrivacyControl ? "denied" : null);
+/** The visitor's own choice on this site, if they made one. */
+function savedChoice(): Choice | null {
+  return readChoice() ?? memoryChoice;
+}
+
+/** Whether this visitor's country has to be asked. Cloudflare answers on our own domain; no answer means ask. */
+async function lookUpConsentNeeded(): Promise<boolean> {
+  try {
+    const response = await fetch("/cdn-cgi/trace", { cache: "no-store" });
+    return needsConsent(response.ok ? countryFromTrace(await response.text()) : null);
+  } catch {
+    return true;
+  }
 }
 
 function subscribe(onChange: () => void) {
@@ -95,17 +106,32 @@ function startClarity() {
 }
 
 /**
- * Loads Google Analytics and Microsoft Clarity only after the visitor accepts.
- * Nothing from either is requested before then, and a Global Privacy Control
- * signal counts as a decline. The choice is kept in localStorage and can be
- * changed any time from the footer.
+ * Loads Google Analytics and Microsoft Clarity. Where the law wants a yes first (`consent-region.ts`) nothing from
+ * either is requested until the visitor accepts; elsewhere they load at once, with the footer to turn them off. A
+ * Global Privacy Control signal counts as a decline everywhere. The choice is kept in localStorage.
  */
 export function AnalyticsConsent() {
   const pathname = usePathname();
   // "pending" on the server and during hydration: no banner, nothing loaded.
-  const choice = useSyncExternalStore<Choice | null | "pending">(subscribe, currentChoice, () => "pending");
+  const saved = useSyncExternalStore<Choice | null | "pending">(subscribe, savedChoice, () => "pending");
+  const [consentNeeded, setConsentNeeded] = useState<boolean | null>(null);
   const [reopened, setReopened] = useState(false);
-  const open = reopened || choice === null;
+  const choice =
+    saved === "pending"
+      ? "wait"
+      : analyticsChoice({ saved, globalPrivacyControl: !!navigator.globalPrivacyControl, consentNeeded });
+  const open = reopened || choice === "ask";
+
+  // Only looked up for a visitor whose own choice does not already decide it.
+  const undecided = saved === null;
+  useEffect(() => {
+    if (!undecided || navigator.globalPrivacyControl) return;
+    let current = true;
+    void lookUpConsentNeeded().then((needed) => current && setConsentNeeded(needed));
+    return () => {
+      current = false;
+    };
+  }, [undecided]);
 
   useEffect(() => {
     const reopen = () => setReopened(true);
@@ -114,22 +140,22 @@ export function AnalyticsConsent() {
   }, []);
 
   useEffect(() => {
-    if (choice !== "granted") return;
+    if (choice !== "on") return;
     loadGoogleAnalytics();
     startClarity();
   }, [choice]);
 
   useEffect(() => {
-    if (choice !== "granted") return;
+    if (choice !== "on") return;
     Clarity.setTag("page", pathname);
   }, [choice, pathname]);
 
   const decide = useCallback(
     (next: Choice) => {
-      const wasGranted = choice === "granted";
+      const wasOn = choice === "on";
       writeChoice(next);
       setReopened(false);
-      if (next === "denied" && wasGranted) {
+      if (next === "denied" && wasOn) {
         clearTrackingCookies();
         // Scripts already running can't be unloaded, so start clean.
         window.location.reload();
@@ -144,33 +170,31 @@ export function AnalyticsConsent() {
     <div
       role="dialog"
       aria-modal="false"
-      aria-labelledby="cookie-title"
-      className="fixed inset-x-4 bottom-4 z-[90] max-w-[440px] rounded-[22px] bg-ink p-6 text-paper shadow-2xl md:left-6 md:bottom-6"
+      aria-label="Cookies"
+      className="fixed inset-x-0 bottom-0 z-[90] border-t border-white/10 bg-ink px-4 py-2.5 text-paper shadow-2xl"
     >
-      <h2 id="cookie-title" className="font-display text-xl font-bold">
-        Cookies, your call
-      </h2>
-      <p className="mt-2 font-sans text-sm leading-relaxed text-[rgba(243,245,249,0.75)]">
-        We&apos;d like to use Google Analytics and Microsoft Clarity (which can record anonymised sessions) to see how
-        this site is used. They set cookies and share data with Google and Microsoft. Nothing loads unless you accept.
-        Details in our <Link href="/cookies" className="underline">cookie policy</Link> and{" "}
-        <Link href="/privacy" className="underline">privacy policy</Link>.
-      </p>
-      <div className="mt-5 flex gap-3">
-        <button
-          type="button"
-          onClick={() => decide("denied")}
-          className="flex-1 rounded-full border border-paper px-4 py-2.5 font-mono text-xs uppercase tracking-[0.08em] hover:bg-paper hover:text-ink"
-        >
-          Decline
-        </button>
-        <button
-          type="button"
-          onClick={() => decide("granted")}
-          className="flex-1 rounded-full border border-paper px-4 py-2.5 font-mono text-xs uppercase tracking-[0.08em] hover:bg-paper hover:text-ink"
-        >
-          Accept
-        </button>
+      <div className="mx-auto flex max-w-5xl flex-col items-center justify-center gap-2 sm:flex-row sm:gap-5">
+        <p className="text-center font-sans text-xs leading-snug text-[rgba(243,245,249,0.75)] sm:text-left">
+          Google Analytics and Microsoft Clarity (which records anonymised sessions) set cookies to show how this site
+          is used. <Link href="/cookies" className="underline">Cookies</Link> and{" "}
+          <Link href="/privacy" className="underline">privacy</Link>.
+        </p>
+        <div className="flex shrink-0 gap-2">
+          <button
+            type="button"
+            onClick={() => decide("denied")}
+            className="rounded-full border border-paper px-4 py-1.5 font-mono text-xs uppercase tracking-[0.08em] hover:bg-paper hover:text-ink"
+          >
+            Decline
+          </button>
+          <button
+            type="button"
+            onClick={() => decide("granted")}
+            className="rounded-full border border-paper px-4 py-1.5 font-mono text-xs uppercase tracking-[0.08em] hover:bg-paper hover:text-ink"
+          >
+            Accept
+          </button>
+        </div>
       </div>
     </div>
   );

@@ -14,10 +14,10 @@ export default function PrivacyPage() {
     <LegalPage
       eyebrow="Legal"
       title="Privacy, _plainly._"
-      updated="November 22, 2026"
+      updated="January 1, 2027"
       summary={[
         { label: "Our apps", text: "Your data stays on your device unless you flip on a feature that syncs it." },
-        { label: "This website", text: "No ads. Analytics cookies only if you accept them, and you can change that any time." },
+        { label: "This website", text: "No ads. Analytics cookies you can turn off, and in Europe, the UK, Canada and China only if you accept them." },
         { label: "Never", text: "We don't sell your data or feed it to advertisers." },
       ]}
       sections={[
@@ -47,11 +47,13 @@ export default function PrivacyPage() {
               <ul>
                 <li>We don&apos;t use advertising cookies or sell data from this site.</li>
                 <li>
-                  With your consent, we use <strong>Google Analytics</strong> (Google LLC) to count visits and see
+                  We use <strong>Google Analytics</strong> (Google LLC) to count visits and see
                   which pages are read, and <strong>Microsoft Clarity</strong> (Microsoft) to see anonymised clicks,
                   scrolling, heatmaps and session replays. Both set cookies and send data to Google and Microsoft,
-                  which may process it outside your country. <strong>Neither loads until you accept</strong> in the
-                  banner; declining, or sending a Global Privacy Control signal, keeps them off. You can change your
+                  which may process it outside your country. <strong>In the European Union, the European
+                  Economic Area, the United Kingdom, Switzerland, Canada and China, neither loads until you accept</strong>{" "}
+                  in the banner. Elsewhere they load when you visit. Declining, or sending a Global Privacy Control
+                  signal, keeps them off. You can change your
                   choice any time with “Cookie settings” in the footer. Details are in our{" "}
                   <Link href="/cookies">Cookie Policy</Link>.
                 </li>
@@ -197,7 +199,8 @@ export default function PrivacyPage() {
           body: (
             <ul>
               <li>
-                <strong>Consent</strong> for website analytics and session replay. You can withdraw it any time
+                <strong>Consent</strong> for website analytics and session replay where the law asks for it
+                (elsewhere we rely on our legitimate interest in improving the site). You can withdraw it any time
                 from the footer.
               </li>
               <li>

@@ -14,10 +14,10 @@ export default function CookiesPage() {
     <LegalPage
       eyebrow="Legal"
       title="Cookies, _plainly._"
-      updated="October 28, 2026"
+      updated="January 1, 2027"
       summary={[
-        { label: "By default", text: "No analytics cookies. Nothing loads until you accept." },
-        { label: "If you accept", text: "Google Analytics and Microsoft Clarity set cookies to measure the site." },
+        { label: "By default", text: "In Europe, the UK, Canada and China, nothing loads until you accept. Elsewhere analytics load when you visit." },
+        { label: "Analytics", text: "Google Analytics and Microsoft Clarity set cookies to measure the site." },
         { label: "Change your mind", text: "Use Cookie settings in the footer any time." },
       ]}
       sections={[
@@ -27,7 +27,11 @@ export default function CookiesPage() {
           body: (
             <p>
               This page covers cookies and similar technologies (such as local storage) on 66labs.dev. Our apps
-              don&apos;t use cookies; what they send is described in the <Link href="/privacy">Privacy Policy</Link>.
+              don&apos;t use cookies; what they send is described in the <Link href="/privacy">Privacy Policy</Link>. If
+              you are in the European Union, the European Economic Area, the United Kingdom, Switzerland, Canada or
+              China, nothing for analytics loads until you accept. Elsewhere it loads when you visit, and you can turn
+              it off with Cookie settings in the footer. To tell which applies, we look up your country from your
+              connection; we don&apos;t keep it.
             </p>
           ),
         },
@@ -38,7 +42,7 @@ export default function CookiesPage() {
             <ul>
               <li>
                 <strong>Your cookie choice</strong> (<code>66labs-consent</code>, local storage): remembers whether
-                you accepted or declined, so we don&apos;t ask on every page. Kept until you clear it.
+                you accepted or declined, if you chose, so we don&apos;t ask on every page. Kept until you clear it.
               </li>
               <li>
                 <strong>Intro animation flag</strong> (session storage): stops the intro from replaying during one
@@ -49,7 +53,7 @@ export default function CookiesPage() {
         },
         {
           id: "analytics",
-          title: "Only if you accept",
+          title: "Analytics",
           body: (
             <>
               <ul>
