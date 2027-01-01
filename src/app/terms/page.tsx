@@ -13,7 +13,7 @@ export default function TermsPage() {
     <LegalPage
       eyebrow="Legal"
       title="Terms & _conditions._"
-      updated="December 24, 2026"
+      updated="January 1, 2027"
       summary={[
         { label: "In short", text: "Use our apps on your own devices. Don't resell or redistribute them." },
         { label: "Paying", text: "Paid licenses run through Kelviq, who handle checkout and receipts." },
@@ -70,6 +70,11 @@ export default function TermsPage() {
               <p>
                 Some apps are free with optional paid features (for example, a Pro license). Prices and what&apos;s
                 included are shown on each app&apos;s page at the time you buy.
+              </p>
+              <p>
+                Where an app offers a free trial of its paid features, it is once per device and starts when
+                you choose to start it. When it ends those features lock until you buy a license, and what you
+                saved with them stays on your device.
               </p>
               <p>
                 Payments are processed by <a href="https://www.kelviq.com">Kelviq</a>. Kelviq acts
