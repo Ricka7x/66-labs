@@ -14,7 +14,7 @@ export default function PrivacyPage() {
     <LegalPage
       eyebrow="Legal"
       title="Privacy, _plainly._"
-      updated="January 1, 2027"
+      updated="January 2, 2027"
       summary={[
         { label: "Our apps", text: "Your data stays on your device unless you flip on a feature that syncs it." },
         { label: "This website", text: "No ads. Analytics cookies you can turn off, and in Europe, the UK, Canada and China only if you accept them." },
@@ -77,10 +77,14 @@ export default function PrivacyPage() {
             <ul>
               <li>Your workspaces, layouts and settings are stored on your Mac.</li>
               <li>
-                Snapback sends <strong>anonymous usage signals</strong> (such as the app launching) through{" "}
-                <a href="https://telemetrydeck.com">TelemetryDeck</a>, so we know roughly how many people use
-                Snapback. These signals contain no personal data or IP addresses. You can turn
-                this off at any time in Snapback under Settings &gt; General. See{" "}
+                Snapback sends <strong>anonymous usage signals</strong> through{" "}
+                <a href="https://telemetrydeck.com">TelemetryDeck</a> when it launches, when a Pro trial starts or
+                ends, and when a Pro license is activated, so we know how many people use Snapback and how many
+                trials become purchases. Each signal includes a random ID made for your installation, scrambled
+                (hashed) before it is sent, and basic technical details such as the app version, macOS version, Mac
+                model and language. It does not include your name, email, license key or anything about your
+                windows, and we do not use it to tell who you are. You can turn this off at any time in Snapback
+                under Settings &gt; General. See{" "}
                 <a href="https://telemetrydeck.com/privacy">TelemetryDeck&apos;s privacy policy</a>.
               </li>
               <li>
@@ -203,7 +207,7 @@ export default function PrivacyPage() {
                 <strong>Contract</strong> for processing your order and checking your license.
               </li>
               <li>
-                <strong>Legitimate interest</strong> in counting anonymous app launches, keeping our apps secure and
+                <strong>Legitimate interest</strong> in counting anonymous app launches, Pro trials and activations, keeping our apps secure and
                 answering your emails.
               </li>
               <li>
